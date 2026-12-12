@@ -1,0 +1,6 @@
+{
+  "name": "GIFT Alpha — IFSC Fund Intelligence",
+  "description": "Verified GIFT City IFSC fund explorer, scoring matrix, and recommendation terminal for Indian investors using official IFSCA and AMC factsheet disclosures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
