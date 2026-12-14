@@ -13,7 +13,7 @@
 
 <br />
 
-[![Live App](https://img.shields.io/badge/TERMINAL-LIVE_APP-10B981?style=for-the-badge&labelColor=07090D)](https://ais-pre-2mvvdqmxk22uiqcajamvtd-1025501172662.asia-southeast1.run.app)
+[![Live App](https://img.shields.io/badge/TERMINAL-LIVE_APP-10B981?style=for-the-badge&labelColor=07090D)](https://giga-gift-alpha.ai.studio/)
 [![Data Integrity](https://img.shields.io/badge/DATA-OFFICIAL_IFSCA_%26_AMC-38BDF8?style=for-the-badge&labelColor=07090D)](#-complete-verified-gift-city-fund-registry)
 [![React 19](https://img.shields.io/badge/REACT-19.0-0E131C?style=for-the-badge&logo=react&logoColor=10B981&labelColor=07090D)](#-tech-stack--design-system)
 [![TypeScript](https://img.shields.io/badge/TYPESCRIPT-STRICT-0E131C?style=for-the-badge&logo=typescript&logoColor=38BDF8&labelColor=07090D)](#-tech-stack--design-system)
